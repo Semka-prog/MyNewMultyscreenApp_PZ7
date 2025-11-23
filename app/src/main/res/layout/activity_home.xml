@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:padding="24dp">
+
+    <!-- Приветствие -->
+    <TextView
+        android:id="@+id/welcomeTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/welcome_message"
+        android:textSize="20sp"
+        android:textColor="@color/on_background"
+        android:gravity="center"
+        android:layout_marginBottom="40dp"
+        android:layout_marginTop="20dp"
+        android:minHeight="48dp" />
+
+    <!-- Три кнопки КЛИК в ряд -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="40dp">
+
+        <Button
+            android:id="@+id/clickButton1"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:minHeight="60dp"
+            android:layout_weight="1"
+            android:text="@string/button_click"
+            android:backgroundTint="@color/primary_500"
+            android:textColor="@color/on_primary"
+            android:textSize="16sp"
+            android:layout_marginEnd="8dp"
+            style="@style/Widget.Material3.Button" />
+
+        <Button
+            android:id="@+id/clickButton2"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:minHeight="60dp"
+            android:layout_weight="1"
+            android:text="@string/button_click"
+            android:backgroundTint="@color/primary_500"
+            android:textColor="@color/on_primary"
+            android:textSize="16sp"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            style="@style/Widget.Material3.Button" />
+
+        <Button
+            android:id="@+id/clickButton3"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:minHeight="60dp"
+            android:layout_weight="1"
+            android:text="@string/button_click"
+            android:backgroundTint="@color/primary_500"
+            android:textColor="@color/on_primary"
+            android:textSize="16sp"
+            android:layout_marginStart="8dp"
+            style="@style/Widget.Material3.Button" />
+
+    </LinearLayout>
+
+    <!-- Заголовок Проф.психика -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/prof_psychology"
+        android:textSize="18sp"
+        android:textColor="@color/on_background"
+        android:layout_marginBottom="16dp"
+        android:gravity="center"
+        android:minHeight="32dp" />
+
+    <!-- Список городов -->
+    <RadioGroup
+        android:id="@+id/cityRadioGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="40dp"
+        android:background="@color/surface"
+        android:padding="16dp">
+
+        <RadioButton
+            android:id="@+id/moscowRadio"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:minHeight="48dp"
+            android:text="@string/city_moscow"
+            android:textSize="16sp"
+            android:textColor="@color/on_background"
+            android:buttonTint="@drawable/radio_button_selector"
+            android:layout_marginBottom="12dp"
+            android:gravity="center_vertical" />
+
+        <RadioButton
+            android:id="@+id/spbRadio"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:minHeight="48dp"
+            android:text="@string/city_spb"
+            android:textSize="16sp"
+            android:textColor="@color/on_background"
+            android:buttonTint="@drawable/radio_button_selector"
+            android:layout_marginBottom="12dp"
+            android:gravity="center_vertical" />
+
+        <RadioButton
+            android:id="@+id/novosibirskRadio"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:minHeight="48dp"
+            android:text="@string/city_novosibirsk"
+            android:textSize="16sp"
+            android:textColor="@color/on_background"
+            android:buttonTint="@drawable/radio_button_selector"
+            android:layout_marginBottom="12dp"
+            android:gravity="center_vertical" />
+
+        <RadioButton
+            android:id="@+id/vladivostokRadio"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:minHeight="48dp"
+            android:text="@string/city_vladivostok"
+            android:textSize="16sp"
+            android:textColor="@color/on_background"
+            android:buttonTint="@drawable/radio_button_selector"
+            android:gravity="center_vertical" />
+
+    </RadioGroup>
+
+    <!-- Кнопка подробной информации -->
+    <Button
+        android:id="@+id/detailsButton"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:minHeight="60dp"
+        android:text="@string/button_details"
+        android:textSize="18sp"
+        android:backgroundTint="@color/secondary_500"
+        android:textColor="@color/on_secondary"
+        android:onClick="onDetailsButtonClick" />
+
+</LinearLayout>

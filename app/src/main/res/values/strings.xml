@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">My MultiScreen App</string>
+    <string name="registration_title">Регистрация</string>
+    <string name="hint_name">Введите ваше имя</string>
+    <string name="hint_last_name">Введите вашу фамилию</string>
+    <string name="hint_phone">Введите ваш контактный номер</string>
+    <string name="button_register">Зарегистрироваться</string>
+    <string name="checkbox_terms">Согласен-а! с условиями использования и политикой конфиденциальности</string>
+    <string name="welcome_message">Иван, приветствуем в нашем приложении</string>
+    <string name="button_click">КЛИК</string>
+    <string name="button_details">Подробная информация</string>
+    <string name="city_moscow">Москва</string>
+    <string name="city_spb">Санкт-Питербург</string>
+    <string name="city_novosibirsk">Новосибирск</string>
+    <string name="city_vladivostok">Владивосток</string>
+    <string name="selection_on">Включено</string>
+    <string name="selection_off">Выключено</string>
+    <string name="checkbox_text_on">Выключить</string>
+    <string name="checkbox_text_off">Включить</string>
+
+
+    <!-- Добавленные строки для исправления ошибок -->
+    <string name="help_button">Помощь</string>
+    <string name="login_button">Вход</string>
+    <string name="prof_psychology">Проф.психика</string>
+
+</resources>

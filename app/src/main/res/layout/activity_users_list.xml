@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:stretchColumns="*"
+    android:showDividers="none">
+
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@color/surface"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Robert Fox"
+            android:textSize="16sp"
+            android:textColor="@color/on_background"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp" />
+
+    </TableRow>
+
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@color/background"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Albert Flores"
+            android:textSize="16sp"
+            android:textColor="@color/on_background"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp" />
+
+    </TableRow>
+
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@color/surface"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Kathryn Murphy"
+            android:textSize="16sp"
+            android:textColor="@color/on_background"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp" />
+
+    </TableRow>
+
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@color/background"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Courtney Henry"
+            android:textSize="16sp"
+            android:textColor="@color/on_background"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp" />
+
+    </TableRow>
+
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@color/surface"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Eleanor Pena"
+            android:textSize="16sp"
+            android:textColor="@color/on_background"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp" />
+
+    </TableRow>
+
+
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@color/background"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Marvin McKinney"
+            android:textSize="16sp"
+            android:textColor="@color/on_background"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp" />
+
+    </TableRow>
+
+    <!-- Darlene Robertson -->
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@color/surface"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Darlene Robertson"
+            android:textSize="16sp"
+            android:textColor="@color/on_background"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp" />
+
+    </TableRow>
+
+    <!-- Bessie Cooper -->
+    <TableRow
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@color/background"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Bessie Cooper"
+            android:textSize="16sp"
+            android:textColor="@color/on_background"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp" />
+
+    </TableRow>
+
+</TableLayout>
